@@ -1,0 +1,69 @@
+body{
+    background-color: #121212;
+    color: #fff;
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+}
+
+#parent{
+     border : 0.5px solid red;
+     display: grid;
+     /* grid-template-rows: 100px 100px 100px;
+     grid-template-columns: 100px 100px 100px 100px; */
+     
+    /* grid-template-rows: repeat(2,100px);
+    grid-template-columns: repeat(4,100px); */
+
+    /* grid-template-columns: 50px 120px 120px 50px; 
+    grid-template-rows: repeat(2,100px); */
+
+    /* grid-template-columns: 50px repeat(2, 150px) 50px; 
+    grid-template-rows: repeat(2,100px); */
+
+    /* grid-template-columns: 1fr 2fr 1fr;
+    grid-template-rows: repeat(2,100px); */
+
+
+
+    grid-template-columns: 100px 1fr 2fr 1fr ;
+     grid-template-rows: repeat(5,100px);
+
+
+}
+
+.child{
+    border: 1px solid rgb(250, 120, 142);
+    background-color: pink;
+    color: #000;
+
+    display: flex;
+    justify-content : center;
+    align-items :  center;
+     
+  
+}
+.child-7{
+     /* grid-column-start: 2;
+     grid-column-end: 5; */
+
+     grid-column-start: 2;
+     grid-column-end: -2;
+}
+
+.child-6{
+    /* grid-row-start : 4;
+    grid-row-end: 5;
+    grid-column-start: 3;
+    grid-column-end: 4; */
+
+    /* grid-row-start : -2;
+    grid-row-end: -1;
+    grid-column-start: 3;
+    grid-column-end: 4; */
+
+    /*shorthand    */
+    /* grid-row : -2/-1;
+    grid-column : 3/4 */
+     
+    /*           rs cs  re ce*/
+    grid-area: -2 /3 /-1 /4;
+}
